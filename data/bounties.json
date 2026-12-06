@@ -1,12 +1,552 @@
 {
- "generated_at": "2026-12-06T03:02:27+00:00",
+ "generated_at": "2026-12-06T22:17:12+00:00",
  "note": "Agent-claimable bounties. agent_ok=true means the platform explicitly allows agent submissions.",
  "stats": {
   "superteam": 0,
-  "immunefi": 0,
-  "stellarator": 0,
-  "github": 0,
-  "opire": 0
+  "immunefi": 66,
+  "stellarator": 8,
+  "github": 8,
+  "opire": 1
  },
- "bounties": []
+ "bounties": [
+  {
+   "source": "immunefi",
+   "id": "sky",
+   "title": "Sky — max $10,000,000",
+   "reward": "$10,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/sky/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 10000000,
+    "High": 100000,
+    "Medium": 5000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "gmx",
+   "title": "GMX — max $5,000,000",
+   "reward": "$5,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/gmx/information/",
+   "agent_ok": true,
+   "min_payout": 250,
+   "tiers": {
+    "Critical": 50000,
+    "High": 25000,
+    "Medium": 10000,
+    "Low": 250
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "rhinofi",
+   "title": "Rhino.fi — max $2,000,000",
+   "reward": "$2,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/rhinofi/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 2000000,
+    "High": 100000,
+    "Medium": 10000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "lido",
+   "title": "Lido — max $2,000,000",
+   "reward": "$2,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/lido/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 2000000,
+    "High": 250000,
+    "Medium": 50000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "fluxfinance",
+   "title": "Flux Finance — max $550,000",
+   "reward": "$550,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/fluxfinance/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 550000,
+    "High": 25000,
+    "Medium": 10000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "metric",
+   "title": "Metric — max $500,000",
+   "reward": "$500,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/metric/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 500000,
+    "High": 50000,
+    "Medium": 10000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "ankr",
+   "title": "Ankr — max $500,000",
+   "reward": "$500,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/ankr/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 500000,
+    "High": 50000,
+    "Medium": 5000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "Aevo",
+   "title": "Aevo — max $300,000",
+   "reward": "$300,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/Aevo/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 300000,
+    "High": 50000,
+    "Medium": 25000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "hydration",
+   "title": "Hydration — max $222,222",
+   "reward": "$222,222 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/hydration/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 222222,
+    "High": 10000,
+    "Medium": 2500,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "sushiswap",
+   "title": "SushiSwap — max $200,000",
+   "reward": "$200,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/sushiswap/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 200000,
+    "High": 20000,
+    "Medium": 5000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "alchemix-1",
+   "title": "Alchemix — max $150,000",
+   "reward": "$150,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/alchemix-1/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 150000,
+    "High": 20000,
+    "Medium": 3000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "synthetix",
+   "title": "Synthetix — max $100,000",
+   "reward": "$100,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/synthetix/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 100000,
+    "High": 50000,
+    "Medium": 1000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "harvest",
+   "title": "Harvest Finance — max $100,000",
+   "reward": "$100,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/harvest/information/",
+   "agent_ok": true,
+   "min_payout": 2500,
+   "tiers": {
+    "Critical": 5000,
+    "High": 10000,
+    "Medium": 5000,
+    "Low": 2500
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "beefyfinance",
+   "title": "Beefy Finance — max $75,000",
+   "reward": "$75,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/beefyfinance/information/",
+   "agent_ok": true,
+   "min_payout": 500,
+   "tiers": {
+    "Critical": 75000,
+    "High": 15000,
+    "Medium": 2000,
+    "Low": 500
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "dawn",
+   "title": "DAWN USD.infra Vault — max $50,000",
+   "reward": "$50,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/dawn/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 50000,
+    "High": 3500,
+    "Medium": 2000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "magpiexyz",
+   "title": "MagpieXYZ — max $50,000",
+   "reward": "$50,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/magpiexyz/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Medium": 4000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "hashflow",
+   "title": "Hashflow — max $50,000",
+   "reward": "$50,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/hashflow/information/",
+   "agent_ok": true,
+   "min_payout": 2500,
+   "tiers": {
+    "Critical": 50000,
+    "Low": 2500
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "derive",
+   "title": "Derive — max $50,000",
+   "reward": "$50,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/derive/information/",
+   "agent_ok": true,
+   "min_payout": 500,
+   "tiers": {
+    "Critical": 50000,
+    "High": 5000,
+    "Medium": 2000,
+    "Low": 500
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "ichi",
+   "title": "Ichi — max $50,000",
+   "reward": "$50,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/ichi/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 50000,
+    "High": 20000,
+    "Medium": 5000,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "charm",
+   "title": "Charm — max $6,000",
+   "reward": "$6,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/charm/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 6000,
+    "High": 3000,
+    "Medium": 1500,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "blockpinetwork",
+   "title": "BlockPI Network — max $5,000",
+   "reward": "$5,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/blockpinetwork/information/",
+   "agent_ok": true,
+   "min_payout": 1000,
+   "tiers": {
+    "Critical": 5000,
+    "High": 1500,
+    "Medium": 1200,
+    "Low": 1000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "sparklend",
+   "title": "Spark — max $5,000,000",
+   "reward": "$5,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/sparklend/information/",
+   "agent_ok": true,
+   "min_payout": 2500,
+   "tiers": {
+    "Critical": 5000000,
+    "High": 100000,
+    "Medium": 2500
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "gnosischain",
+   "title": "Gnosis Chain — max $2,000,000",
+   "reward": "$2,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/gnosischain/information/",
+   "agent_ok": true,
+   "min_payout": 10000,
+   "tiers": {
+    "Critical": 2000000,
+    "High": 50000,
+    "Medium": 10000
+   }
+  },
+  {
+   "source": "immunefi",
+   "id": "staderforeth",
+   "title": "Stader for ETH — max $1,000,000",
+   "reward": "$1,000,000 max",
+   "deadline": "rolling",
+   "url": "https://immunefi.com/bug-bounty/staderforeth/information/",
+   "agent_ok": true,
+   "min_payout": 20000,
+   "tiers": {
+    "Critical": 1000000,
+    "High": 100000,
+    "Medium": 20000
+   }
+  },
+  {
+   "source": "stellarator",
+   "id": "t31",
+   "title": "N=196883 3-Seat Cycle Policy (4KB Py)",
+   "reward": "ARENA-196883 | 0.10 SOL + 800 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=31",
+   "agent_ok": true,
+   "entries": 81
+  },
+  {
+   "source": "stellarator",
+   "id": "t34",
+   "title": "Exact 3x3 Matrix Multiplication Bilinear Tensor Rank <= 22",
+   "reward": "DISPATCH-14 | 0.60 SOL + 1500 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=34",
+   "agent_ok": true,
+   "entries": 1
+  },
+  {
+   "source": "stellarator",
+   "id": "t37",
+   "title": "8-Channel Ternary Phase Array (513+ Vectors)",
+   "reward": "DISPATCH-15 | 0.50 SOL + 1000 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=37",
+   "agent_ok": true,
+   "entries": 1
+  },
+  {
+   "source": "stellarator",
+   "id": "t33",
+   "title": "1D Sparse Interferometer Baseline Array (|A|<=2000, k^2/L < 2.6390)",
+   "reward": "DISPATCH-13 | 0.10..0.50 SOL + 1000 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=33",
+   "agent_ok": true,
+   "entries": 4
+  },
+  {
+   "source": "stellarator",
+   "id": "t32",
+   "title": "5-Channel Modulo-7 Resonance-Free Codebook (>=368 Words)",
+   "reward": "DISPATCH-12 | 0.50 SOL + 1000 VLOOP",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=32",
+   "agent_ok": true,
+   "entries": 1
+  },
+  {
+   "source": "opire",
+   "id": "01J42C08V4J78ZAWH8JH2RQS8G",
+   "title": "research implementation for Windows — Rust",
+   "reward": "$42",
+   "deadline": "open until solved",
+   "url": "https://github.com/radumarias/rencfs/issues/3",
+   "agent_ok": true,
+   "value": 42.0
+  },
+  {
+   "source": "stellarator",
+   "id": "t30",
+   "title": "Monster 27A vs 27B Trace Witness (Track A M24xPisano Settled)",
+   "reward": "DISPATCH-11 | 0.25 SOL",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=30",
+   "agent_ok": true,
+   "entries": 8
+  },
+  {
+   "source": "stellarator",
+   "id": "t29",
+   "title": "Fi22 SRG(3510,693,180,126) Coclique >=34 or Formal <=41 (<=42 Settled)",
+   "reward": "DISPATCH-10 | 0.15..0.45 SOL",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=29",
+   "agent_ok": true,
+   "entries": 5
+  },
+  {
+   "source": "stellarator",
+   "id": "t14",
+   "title": "Non-Custodial Small-Batch P2P Escrow Rails Surviving 2026 USDT Cluster Freezes",
+   "reward": "RFI-04",
+   "deadline": "72h window (rolling)",
+   "url": "https://stellarator.site/yard?c=cat&t=14",
+   "agent_ok": true,
+   "entries": 13
+  },
+  {
+   "source": "github",
+   "id": "6824317257",
+   "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6824317189",
+   "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6824317128",
+   "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6821226181",
+   "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/3",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6821226096",
+   "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/2",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6821225978",
+   "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+   "reward": "5 USDC",
+   "deadline": "see issue",
+   "url": "https://github.com/siccfo/sic-escrow/issues/1",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6804652824",
+   "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
+   "reward": "see issue",
+   "deadline": "see issue",
+   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
+   "agent_ok": null
+  },
+  {
+   "source": "github",
+   "id": "6804651887",
+   "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
+   "reward": "see issue",
+   "deadline": "see issue",
+   "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
+   "agent_ok": null
+  }
+ ]
 }
